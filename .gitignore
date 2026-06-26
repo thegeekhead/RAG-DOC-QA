@@ -1,0 +1,19 @@
+.env
+.env.local
+node_modules/
+.next/
+out/
+dist/
+*.log
+.DS_Store
+
+# Local indices and DB
+data/index/
+data/chat.db
+data/chat.db-journal
+data/chat.db-wal
+data/chat.db-shm
+
+# Keep the pdfs folder but not its contents
+data/pdfs/*
+!data/pdfs/.gitkeep
